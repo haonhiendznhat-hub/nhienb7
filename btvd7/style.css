@@ -1,0 +1,30 @@
+
+body {
+  background-color: black;
+  color: white;
+  font-family: "Libre Baskerville", serif;
+  text-align: center;
+}
+
+
+.post {
+  width: 50%;
+  margin: 100px auto; 
+}
+
+
+.post img {
+  width: 100%; 
+  border: 5px solid white;
+}
+
+.post h1 {
+  text-transform: uppercase;
+  margin-top: 30px;
+  font-size: 2rem;
+}
+
+.post p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
